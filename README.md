@@ -1,17 +1,23 @@
 # Multi Cursor (Minecraft 1.20.1 / Fabric)
 
-## ビルド (Windows PowerShell, JDK 17 または 21)
+## Build (Windows PowerShell, JDK 17 or 21)
     .\gradlew.bat build
-`build\libs\multicursor-1.0.0.jar` を mods フォルダへ。Fabric API が必要です。
+Place `build\libs\multicursor-1.0.0.jar` in the mods folder. Requires the Fabric API.
 
-## 操作
-- Alt + 左ドラッグ: なぞったアイテムを選択
-- 空きスロットで放す: そのスロットから順に、同じインベントリの空きへ配置
-- シュルカーボックスの上で放す: 収納(入りきらない分は元の位置に残る)
-- 右クリック / Esc / スロット外で放す: キャンセル
+## Controls
 
-## 仕様
-- シュルカーから選び始めた場合だけ、シュルカー自体も選択されます
-- クラフト結果・かまど出力などの取り出し専用枠は対象外
-- クリエイティブのインベントリ画面では無効
-- 収納先はバニラのシュルカーボックスのみ(エンダーチェストは非対応)
+- Alt + drag left: Select the items you drag over
+
+- Drop on an empty slot: Place items into empty slots in that inventory, starting from the selected slot
+
+- Drop on a Shulker Box: Store items (any items that don’t fit will remain in their original positions)
+
+- Right-click / Esc / drop outside a slot: Cancel
+
+## Specifications
+
+- Slots intended solely for retrieving items (such as crafting results or furnace output) are excluded
+
+- This feature is disabled in the Creative inventory screen
+
+- Items can only be stored in vanilla Shulker Boxes (Ender Chests are not supported)
